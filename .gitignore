@@ -10,6 +10,7 @@
 !.yarn/releases
 !.yarn/versions
 old
+next-gen-app-builder
 
 # testing
 /coverage
