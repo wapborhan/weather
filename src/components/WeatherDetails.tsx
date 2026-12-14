@@ -4,6 +4,8 @@ import { MdAir } from "react-icons/md";
 import { ImMeter } from "react-icons/im";
 import { SingleWeatherDetailProps, WeatherDetailProps } from "@/utils/types";
 
+export type { WeatherDetailProps };
+
 export default function WeatherDetails(props: WeatherDetailProps) {
   const {
     visability = "25km",
